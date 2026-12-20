@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>無断駐車 警告</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "IPAPGothic", "IPAGothic", sans-serif; color: #111; }
+  .sheet { width: 210mm; height: 297mm; padding: 12mm; }
+  .frame { height: 100%; border: 3mm solid #c00000; padding: 8mm 11mm 7mm; display: flex; flex-direction: column; }
+  h1 { margin: 0; background: #c00000; color: #fff; text-align: center; font-size: 38pt; letter-spacing: 0.12em; padding: 5mm 0; font-weight: bold; }
+  .lead { margin: 6mm 0 0; text-align: center; font-size: 21pt; font-weight: bold; line-height: 1.5; }
+  .body { margin-top: 5mm; font-size: 14pt; line-height: 1.7; }
+  .body p { margin: 0 0 3mm; }
+  .em { color: #c00000; font-weight: bold; }
+  .box { margin-top: 3mm; border: 0.6mm solid #111; padding: 4mm 6mm; font-size: 14pt; line-height: 1.65; }
+  .box .t { font-weight: bold; font-size: 16pt; margin-bottom: 2mm; }
+  .box ol { margin: 0; padding-left: 7mm; }
+  .tow { margin-top: 5mm; background: #fff2a8; border: 0.8mm solid #c00000; text-align: center; font-size: 19pt; font-weight: bold; line-height: 1.5; padding: 4mm 4mm; color: #c00000; }
+  .fields { margin-top: auto; font-size: 14pt; }
+  .row { display: flex; align-items: flex-end; margin-top: 4mm; }
+  .row .k { white-space: nowrap; }
+  .row .v { flex: 1; border-bottom: 0.4mm solid #111; height: 9mm; margin-left: 3mm; }
+  .sign { margin-top: 5mm; text-align: right; font-size: 14pt; font-weight: bold; }
+</style>
+</head>
+<body>
+<div class="sheet"><div class="frame">
+  <h1>無断駐車 警告</h1>
+  <p class="lead">ここは契約者専用の月極駐車場です。<br>無断での駐車は一切認めていません。</p>
+  <div class="body">
+    <p>この車両による無断駐車は、<span class="em">2026年6月以降、記録しているだけで今回が7回目</span>です。</p>
+    <p>ナンバー・日時は写真で記録しており、<span class="em">これまでに警察へ4回通報</span>し、現地対応を受けています。管理会社にも報告済みです。</p>
+  </div>
+  <div class="box">
+    <div class="t">今後、無断駐車を確認した場合</div>
+    <ol>
+      <li>ただちに警察および管理会社へ通報します。</li>
+      <li>車両の所有者を照会し、これまでの分を含めた損害の賠償を請求します。</li>
+      <li>レッカー移動を行います。移動・保管にかかる費用は所有者に請求します。</li>
+    </ol>
+  </div>
+  <div class="tow">次回は予告なくレッカー移動します。<br>二度と駐車しないでください。</div>
+  <div class="fields">
+    <div class="row"><span class="k">確認日時：</span><span class="v"></span></div>
+    <div class="row"><span class="k">車両ナンバー：</span><span class="v"></span></div>
+  </div>
+  <div class="sign">本区画 契約者</div>
+</div></div>
+</body>
+</html>
