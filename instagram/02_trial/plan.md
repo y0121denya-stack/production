@@ -22,5 +22,5 @@
 
 ## 画像
 - `slides.html`：7枚分（`#s1`〜`#s7`）。各 1080×1350（4:5）。
-- 写真・ロゴはリポジトリに置かない。counsel / floor / cable / rental / locker / amenity / room / bridge の各 jpg とロゴ png を同じフォルダに置いてから描き出す。
+- 写真・ロゴはリポジトリに置かない。bridge / floor / cable / rental / locker / amenity / room / stretch の各 jpg とロゴ png を同じフォルダに置いてから描き出す。
 - 「事務エリア」の確認が取れていないため、3枚目は「2階のご案内」と表記した。
