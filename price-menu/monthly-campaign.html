@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>月額コースキャンペーン｜絆Style-gym Legame</title>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Great+Vibes&family=Nunito:wght@900&display=swap" rel="stylesheet">
 <style>
   @page { size: A4; margin: 0; }
   :root{
@@ -131,6 +131,22 @@
   h1 .mon{position:static;transform:none;margin-right:.3em;font-size:inherit;letter-spacing:0;color:var(--rose-dk)}
   h1 .mon .d{font-size:36px;letter-spacing:.02em}
   h1 .mon .m{font-size:28px;margin-left:1px}
+  /* A・B・Cを主役に：枠を太く・幅を広く。P・Rは小さめ */
+  .groups{grid-template-columns:3.9fr 1.7fr}
+  .courses{grid-template-columns:1.3fr 1.3fr 1.3fr .85fr .85fr}
+  .cc:not(.p):not(.r){border-width:4px}
+  /* コース記号（A・B・C・P・R）を見やすく */
+  .cc .badge{font-family:"Nunito","Zen Maru Gothic",sans-serif;font-weight:900;width:44px;height:44px;font-size:27px;padding-bottom:0;letter-spacing:0}
+  .cc .nm{font-size:14px;color:var(--ink)}
+  .cc.p,.cc.r{padding:10px 4px 10px}
+  .cc.p .badge,.cc.r .badge{width:32px;height:32px;font-size:19px}
+  .cc.p .nm,.cc.r .nm{font-size:11px;letter-spacing:.02em}
+  .cc.p .what,.cc.r .what{font-size:9px}
+  .cc.p .what b,.cc.r .what b{font-size:10px}
+  .cc.p .price .yen,.cc.r .price .yen{font-size:18px}
+  .cc.p .price .reg,.cc.r .price .reg{font-size:8.5px}
+  .cc.p .price .sp .lb,.cc.r .price .sp .lb{font-size:8.5px;padding:3px 7px}
+  .cc:not(.p):not(.r) .price .sp .yen{font-size:27px}
 </style>
 </head>
 <body data-campaign="2027-1">
