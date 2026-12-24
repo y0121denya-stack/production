@@ -6,7 +6,7 @@
 <style>
   :root{
     --grad: linear-gradient(90deg,#eefaa0 0%,#c9f3c4 45%,#9fe6ea 100%);
-    --ink:#3a464a; --lime:#d6ff3a; --limeD:#9ccc00; --mag:#b5006e; --cyan:#0fb2c4; --bg:#f7f9f3;
+    --ink:#222222; --lime:#d6ff3a; --limeD:#9ccc00; --mag:#b5006e; --cyan:#0fb2c4; --bg:#f7f9f3;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   body{background:#888;font-family:"Zen Maru Gothic",sans-serif;color:var(--ink)}
@@ -15,15 +15,15 @@
   .top{top:0;justify-content:space-between;padding:0 78px}
   .top img{height:68px}
   .top .sep{width:2px;height:64px;background:rgba(58,70,74,.35)}
-  .top .st{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:38px;letter-spacing:.06em}
+  .top .st{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:40px;letter-spacing:.06em;color:#34406b}
   .top .st b{font-size:46px}
-  .bottom{bottom:0;justify-content:center;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:38px;letter-spacing:.1em}
-  .bottom .box{border:2px solid rgba(58,70,74,.55);height:84px;width:880px;display:flex;align-items:center;justify-content:center;gap:16px}
+  .bottom{bottom:0;justify-content:center;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:36px;letter-spacing:.1em;color:#4a4a4a}
+  .bottom .box{border:2px solid rgba(58,70,74,.55);height:92px;width:994px;display:flex;align-items:center;justify-content:center;gap:16px}
   .body{position:absolute;left:0;right:0;top:132px;height:1086px}
   .pno{position:absolute;right:40px;top:156px;z-index:6;background:rgba(35,31,32,.75);color:#fff;font-family:"Montserrat",sans-serif;font-weight:600;font-size:24px;padding:6px 16px;border-radius:30px;letter-spacing:.05em}
-  .en{font-family:"Montserrat",sans-serif;font-weight:800;letter-spacing:.4em;font-size:28px;color:#7aa300;text-shadow:0 0 8px #fff,0 0 4px #fff}
+  .en{font-family:"Montserrat",sans-serif;font-weight:800;letter-spacing:.4em;font-size:28px;color:var(--mag);text-shadow:0 0 8px #fff,0 0 4px #fff}
   .h{font-weight:900;font-size:70px;letter-spacing:.06em;line-height:1.25}
-  .h .hl{background:linear-gradient(transparent 62%,var(--lime) 62%)}
+  .h .hl{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 94%,transparent 94%);padding:0 4px}
   .check{width:46px;height:46px;flex:none}
   .photo{position:absolute;overflow:hidden}
   .photo img{position:absolute}
@@ -64,8 +64,8 @@
   .s3 .num{width:82px;height:82px;border-radius:50%;background:#fff;border:4px solid var(--ink);display:flex;align-items:center;justify-content:center;font-family:"Montserrat",sans-serif;font-weight:800;font-size:38px;flex:none;z-index:1}
   .s3 .txt{flex:1;display:flex;align-items:center;justify-content:space-between;font-size:38px;font-weight:900}
   .s3 .txt small{display:block;font-size:26px;font-weight:700;color:#6b7679;margin-top:2px}
-  .s3 .fl{font-family:"Montserrat",sans-serif;font-weight:800;font-size:26px;color:#fff;background:var(--cyan);border-radius:10px;padding:4px 14px;flex:none}
-  .s3 .fl.room{background:var(--ink);font-family:"Zen Maru Gothic";font-weight:900}
+  .s3 .fl{font-family:"Montserrat",sans-serif;font-weight:800;font-size:26px;color:var(--mag);background:#fff;border:3px solid var(--mag);border-radius:30px;padding:2px 18px;flex:none}
+  .s3 .fl.room{font-family:"Zen Maru Gothic";font-weight:900}
   .s3 .main{background:#fff;border-radius:22px;box-shadow:0 6px 20px rgba(181,0,110,.15);margin:8px -20px;padding:0 20px;height:132px;border:3px solid var(--mag)}
   .s3 .main .num{background:var(--mag);border-color:var(--mag);color:#fff}
   .s3 .main .dur{display:inline-flex;align-items:baseline;gap:4px;color:var(--mag);font-size:30px;font-weight:900;flex:none}
@@ -122,14 +122,14 @@
   .s7 .gift{margin-top:24px;font-size:38px;font-weight:900;color:var(--mag)}
   .s7 .gift b{background:linear-gradient(transparent 60%,#ffd6ec 60%)}
   .s7 .acc{position:absolute;left:90px;right:90px;bottom:40px;display:flex;gap:20px}
-  .s7 .acc div{flex:1;height:96px;border-radius:18px;background:#231f20;color:var(--lime);display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:900}
+  .s7 .acc div{flex:1;height:96px;border-radius:48px;background:#fff;border:3px solid var(--mag);color:var(--mag);display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:900}
 </style>
 </head>
 <body>
 
 <!-- ============ 1 表紙 ============ -->
 <section class="slide s1" id="s1">
-  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">地下鉄琴似駅 徒歩<b>1</b>分</div></div>
+  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="body">
     <div class="copy">
       <div class="lead">初めてでも安心！</div>
@@ -144,7 +144,7 @@
 
 <!-- ============ 2 おすすめ ============ -->
 <section class="slide s2" id="s2">
-  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">地下鉄琴似駅 徒歩<b>1</b>分</div></div>
+  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">02 / 07</div>
   <div class="body">
     <div class="photo"><img src="floor.jpg" style="width:1080px;top:-200px;left:0" alt=""></div>
@@ -157,12 +157,12 @@
     </div>
     <div class="foot">ひとつでも当てはまったら<br><b>トレーナーと一緒に</b>始めましょう！</div>
   </div>
-  <div class="band bottom"><div class="box">ご予約はプロフィールの公式LINEから</div></div>
+  <div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div>
 </section>
 
 <!-- ============ 3 流れ ============ -->
 <section class="slide s3" id="s3">
-  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">地下鉄琴似駅 徒歩<b>1</b>分</div></div>
+  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">03 / 07</div>
   <div class="body">
     <div class="head"><div class="en">FLOW</div><div class="h">当日の<span class="hl">流れ</span></div><div class="time">全体で約<b>80</b>分</div></div>
@@ -175,12 +175,12 @@
       <div class="step"><div class="num">6</div><div class="txt"><div>料金・キャンペーンのご説明<small>ご質問にもお答えします</small></div><span class="fl room">個室</span></div></div>
     </div>
   </div>
-  <div class="band bottom"><div class="box">ご予約はプロフィールの公式LINEから</div></div>
+  <div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div>
 </section>
 
 <!-- ============ 4 やること ============ -->
 <section class="slide s4" id="s4">
-  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">地下鉄琴似駅 徒歩<b>1</b>分</div></div>
+  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">04 / 07</div>
   <div class="body">
     <div class="photo"><img src="cable.jpg" style="width:1080px;top:-90px;left:0" alt=""></div>
@@ -193,12 +193,12 @@
       <div class="item"><svg class="check" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#d6ff3a"/><path d="M12 25l8 8 16-17" fill="none" stroke="#3a464a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>入会後と同じ<b>パーソナルトレーニング</b></span></div>
     </div>
   </div>
-  <div class="band bottom"><div class="box">ご予約はプロフィールの公式LINEから</div></div>
+  <div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div>
 </section>
 
 <!-- ============ 5 手ぶら ============ -->
 <section class="slide s5" id="s5">
-  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">地下鉄琴似駅 徒歩<b>1</b>分</div></div>
+  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">05 / 07</div>
   <div class="body">
     <div class="head"><div class="en">BELONGINGS</div><div class="h"><span class="hl">手ぶら</span>でOK！</div><div class="sub">体験の日は何も持たずにお越しください</div></div>
@@ -209,12 +209,12 @@
     </div>
     <div class="note">お仕事帰りにも<b>そのまま</b>寄れます</div>
   </div>
-  <div class="band bottom"><div class="box">ご予約はプロフィールの公式LINEから</div></div>
+  <div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div>
 </section>
 
 <!-- ============ 6 料金 ============ -->
 <section class="slide s6" id="s6">
-  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">地下鉄琴似駅 徒歩<b>1</b>分</div></div>
+  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">06 / 07</div>
   <div class="body">
     <div class="photo"><img src="room.jpg" style="width:1080px;top:-120px;left:0" alt=""></div>
@@ -227,12 +227,12 @@
     </div>
     <div class="safe"><b>無理な勧誘</b>はいたしません</div>
   </div>
-  <div class="band bottom"><div class="box">ご予約はプロフィールの公式LINEから</div></div>
+  <div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div>
 </section>
 
 <!-- ============ 7 予約 ============ -->
 <section class="slide s7" id="s7">
-  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">地下鉄琴似駅 徒歩<b>1</b>分</div></div>
+  <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">07 / 07</div>
   <div class="body">
     <div class="photo"><img src="stretch.jpg" style="width:1080px;top:-20px;left:0" alt=""></div>
@@ -242,9 +242,9 @@
       <div class="line">公式LINEから簡単予約</div>
       <div class="gift"><b>インスタからのご予約限定　入会特典あり</b></div>
     </div>
-    <div class="acc"><div>琴似駅 徒歩1分</div><div>専用駐車場あり</div></div>
+    <div class="acc"><div style="font-family:Montserrat,sans-serif;letter-spacing:.04em">@gymlegame_kotoni</div></div>
   </div>
-  <div class="band bottom"><div class="box" style="font-family:'Montserrat',sans-serif;letter-spacing:.06em">@gymlegame_kotoni</div></div>
+  <div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div>
 </section>
 
 </body>
