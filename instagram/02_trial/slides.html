@@ -74,8 +74,8 @@
   /* 4 やること */
   .s4 .body{background:var(--bg)}
   .s4 .photo{left:0;right:0;top:0;height:470px}
-  .s4 .head{position:absolute;left:0;right:0;top:500px;text-align:center}
-  .s4 .list{position:absolute;left:90px;right:90px;top:650px;display:flex;flex-direction:column;gap:10px}
+  .s4 .head{position:absolute;left:0;right:0;top:516px;text-align:center}
+  .s4 .list{position:absolute;left:90px;right:90px;top:666px;display:flex;flex-direction:column;gap:10px}
   .s4 .item{display:flex;align-items:center;gap:22px;font-size:38px;font-weight:700;height:70px;border-bottom:2px dashed #cdd5d6}
   .s4 .item:last-child{border-bottom:none}
   .s4 .item b{color:var(--mag)}
@@ -139,6 +139,20 @@
   .s7 .tel{flex:1;text-align:center;line-height:1.2}
   .s7 .tel small{display:block;font-size:28px;font-weight:700;color:#555}
   .s7 .tel b{font-family:"Montserrat",sans-serif;font-weight:800;font-size:50px;letter-spacing:.02em}
+
+  /* 4枚目：斜めの3枚ブロック */
+  .s4 .tri{position:absolute;left:0;right:0;top:24px;height:470px}
+  .s4 .pn{position:absolute;top:0;bottom:0;overflow:hidden}
+  .s4 .pn img{position:absolute}
+  .s4 .p1{left:0;width:420px;clip-path:polygon(0 0,100% 0,calc(100% - 90px) 100%,0 100%)}
+  .s4 .p2{left:342px;width:426px;clip-path:polygon(90px 0,100% 0,calc(100% - 90px) 100%,0 100%)}
+  .s4 .p3{left:690px;width:390px;clip-path:polygon(90px 0,100% 0,100% 100%,0 100%)}
+  .s4 .p1 img{height:470px;left:-110px;top:0}
+  .s4 .p2 img{height:560px;left:-150px;top:-40px}
+  .s4 .p3 img{height:470px;left:-100px;top:0}
+  .s4 .lb{position:absolute;bottom:16px;background:rgba(34,34,34,.85);color:#fff;font-size:26px;font-weight:900;border-radius:30px;padding:4px 18px;white-space:nowrap}
+  .s4 .p1 .lb{left:20px}
+  .s4 .pno{right:auto;left:40px} .s4 .p2 .lb{left:40px} .s4 .p3 .lb{left:24px}
 </style>
 </head>
 <body>
@@ -199,14 +213,18 @@
   <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">04 / 07</div>
   <div class="body">
-    <div class="photo"><img src="cable.jpg" style="width:1080px;top:-90px;left:0" alt=""></div>
+    <div class="tri">
+      <div class="pn p1"><img src="p4_counsel.jpg" alt=""><span class="lb">カウンセリング</span></div>
+      <div class="pn p2"><img src="p4_cond.jpg" alt=""><span class="lb">コンディショニング</span></div>
+      <div class="pn p3"><img src="p4_train.jpg" alt=""><span class="lb">トレーニング</span></div>
+    </div>
     <div class="head"><div class="en">CONTENTS</div><div class="h">体験で<span class="hl">やること</span></div></div>
     <div class="list">
-      <div class="item"><svg class="check" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#d6ff3a"/><path d="M12 25l8 8 16-17" fill="none" stroke="#3a464a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>カウンセリング（お悩み・目標）</div>
+      <div class="item"><svg class="check" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#d6ff3a"/><path d="M12 25l8 8 16-17" fill="none" stroke="#3a464a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>カウンセリング（お悩み・目標・アドバイス）</div>
       <div class="item"><svg class="check" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#d6ff3a"/><path d="M12 25l8 8 16-17" fill="none" stroke="#3a464a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>姿勢チェック</div>
-      <div class="item"><svg class="check" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#d6ff3a"/><path d="M12 25l8 8 16-17" fill="none" stroke="#3a464a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>食事のアドバイス</div>
-      <div class="item"><svg class="check" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#d6ff3a"/><path d="M12 25l8 8 16-17" fill="none" stroke="#3a464a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>普段の生活でできることのアドバイス</div>
-      <div class="item"><svg class="check" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#d6ff3a"/><path d="M12 25l8 8 16-17" fill="none" stroke="#3a464a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>入会後と同じ<b>パーソナルトレーニング</b></span></div>
+      <div class="item"><svg class="check" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#d6ff3a"/><path d="M12 25l8 8 16-17" fill="none" stroke="#3a464a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>コンディショニング</div>
+      <div class="item"><svg class="check" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#d6ff3a"/><path d="M12 25l8 8 16-17" fill="none" stroke="#3a464a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>パーソナルトレーニング</b></span></div>
+      <div class="item"><svg class="check" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#d6ff3a"/><path d="M12 25l8 8 16-17" fill="none" stroke="#3a464a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>料金・キャンペーンのご説明</div>
     </div>
   </div>
   <div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div>
