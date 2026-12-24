@@ -22,7 +22,7 @@
 
 ## 画像
 - `slides.html`：7枚分（`#s1`〜`#s7`）。各 1080×1350（4:5）。
-- 写真・ロゴはリポジトリに置かない。bridge / floor / rental / locker / amenity / room / stretch / p4_counsel / p4_cond / p4_train の各 jpg とロゴ png を同じフォルダに置いてから描き出す。
+- 写真・ロゴはリポジトリに置かない。bridge / floor / rental / locker / amenity / room / p7_squat / p4_counsel / p4_cond / p4_train の各 jpg とロゴ png を同じフォルダに置いてから描き出す。
 - 「事務エリア」の確認が取れていないため、3枚目は「2階のご案内」と表記した。
 - 表紙（1枚目）は店長がCanvaで作成したものを使う。`slides.html` の `#s1` は使わない。
 - 2〜7枚目は表紙に合わせ、上の帯を「パーソナル×ジム通い放題」、下の帯を「地下鉄琴似駅徒歩1分／専用駐車場あり」、強調色を濃いピンクにした。
