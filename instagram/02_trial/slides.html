@@ -21,9 +21,10 @@
   .bottom .box{border:2px solid rgba(58,70,74,.55);height:92px;width:994px;display:flex;align-items:center;justify-content:center;gap:16px}
   .body{position:absolute;left:0;right:0;top:132px;height:1086px}
   .pno{position:absolute;right:40px;top:156px;z-index:6;background:rgba(35,31,32,.75);color:#fff;font-family:"Montserrat",sans-serif;font-weight:600;font-size:24px;padding:6px 16px;border-radius:30px;letter-spacing:.05em}
-  .en{font-family:"Montserrat",sans-serif;font-weight:800;letter-spacing:.4em;font-size:28px;color:var(--mag);text-shadow:0 0 8px #fff,0 0 4px #fff}
+  .en{font-family:"Montserrat",sans-serif;font-weight:800;letter-spacing:.4em;font-size:28px;color:#34406b;text-shadow:0 0 8px #fff,0 0 4px #fff}
   .h{font-weight:900;font-size:70px;letter-spacing:.06em;line-height:1.25}
-  .h .hl{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 94%,transparent 94%);padding:0 4px}
+  .h .hl{color:var(--mag);position:relative}
+  .h .hl::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:10px;background:radial-gradient(circle,var(--mag) 3.5px,transparent 4px) 0 0/22px 10px repeat-x}
   .check{width:46px;height:46px;flex:none}
   .photo{position:absolute;overflow:hidden}
   .photo img{position:absolute}
@@ -131,25 +132,6 @@
   .s7 .gift .g2{font-size:60px;font-weight:900;color:var(--lime);line-height:1.15}
   .s7 .gift .g3{font-size:28px;font-weight:700;margin-top:6px}
 
-  /* 2〜5枚目：濃い背景で目立たせる */
-  .dk .body{background:#1e2427;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 22px);color:#fff}
-  .dk .h{color:#fff}
-  .dk .h .hl{color:#1e2427}
-  .dk .en{color:var(--lime);text-shadow:none}
-  .dk .pno{background:var(--lime);color:#1e2427}
-  .s2.dk .photo::after{background:linear-gradient(180deg,rgba(30,36,39,0) 35%,rgba(30,36,39,1) 100%)}
-  .s2.dk .item{color:#222;box-shadow:none;border-left:10px solid var(--lime)}
-  .s2.dk .foot b,.s4.dk .item b,.s5.dk .note b{color:var(--lime)}
-  .s3.dk .flow::before{background:repeating-linear-gradient(180deg,#5d6a6e 0 10px,transparent 10px 18px)}
-  .s3.dk .num{background:#1e2427;border-color:#fff;color:#fff}
-  .s3.dk .txt small{color:#aab6b9}
-  .s3.dk .fl{background:transparent;color:var(--lime);border-color:var(--lime)}
-  .s3.dk .time{background:var(--lime);color:#1e2427}
-  .s3.dk .main{color:#222;background:#fff}
-  .s3.dk .main .num{color:#fff}
-  .s4.dk .item{border-bottom-color:#46525a}
-  .s4.dk .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,36,39,0) 70%,rgba(30,36,39,1) 100%)}
-  .s5.dk .card{border:3px solid var(--lime)}
 </style>
 </head>
 <body>
@@ -170,7 +152,7 @@
 </section>
 
 <!-- ============ 2 おすすめ ============ -->
-<section class="slide s2 dk" id="s2">
+<section class="slide s2" id="s2">
   <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">02 / 07</div>
   <div class="body">
@@ -188,7 +170,7 @@
 </section>
 
 <!-- ============ 3 流れ ============ -->
-<section class="slide s3 dk" id="s3">
+<section class="slide s3" id="s3">
   <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">03 / 07</div>
   <div class="body">
@@ -206,7 +188,7 @@
 </section>
 
 <!-- ============ 4 やること ============ -->
-<section class="slide s4 dk" id="s4">
+<section class="slide s4" id="s4">
   <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">04 / 07</div>
   <div class="body">
@@ -224,7 +206,7 @@
 </section>
 
 <!-- ============ 5 手ぶら ============ -->
-<section class="slide s5 dk" id="s5">
+<section class="slide s5" id="s5">
   <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">05 / 07</div>
   <div class="body">
