@@ -99,14 +99,17 @@
   .s6 .photo{left:0;right:0;top:0;height:400px}
   .s6 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,249,243,.1) 30%,rgba(247,249,243,1) 100%)}
   .s6 .head{position:absolute;left:0;right:0;top:300px;text-align:center}
-  .s6 .price{position:absolute;left:90px;right:90px;top:470px;background:#fff;border-radius:28px;box-shadow:0 8px 30px rgba(58,70,74,.12);padding:40px 40px 46px;text-align:center}
+  .s6 .price{position:absolute;left:90px;right:90px;top:450px;background:#fff;border-radius:28px;box-shadow:0 8px 30px rgba(58,70,74,.12);padding:30px 40px 34px;text-align:center}
   .s6 .reg{font-size:38px;font-weight:700;color:#7a8487}
   .s6 .reg s{font-family:"Montserrat",sans-serif;font-weight:600;font-size:52px;text-decoration-thickness:4px;text-decoration-color:var(--mag);margin-left:8px}
   .s6 .arrow{width:0;height:0;border-left:30px solid transparent;border-right:30px solid transparent;border-top:30px solid var(--mag);margin:18px auto 10px}
   .s6 .camp{display:inline-block;background:var(--mag);color:#fff;font-weight:900;font-size:34px;border-radius:30px;padding:4px 28px}
   .s6 .now{display:flex;align-items:baseline;justify-content:center;gap:6px;color:var(--mag);font-weight:900;margin-top:4px}
-  .s6 .now b{font-family:"Montserrat",sans-serif;font-weight:800;font-size:190px;line-height:1;letter-spacing:-.02em}
+  .s6 .now b{font-family:"Montserrat",sans-serif;font-weight:800;font-size:170px;line-height:1;letter-spacing:-.02em}
   .s6 .now span{font-size:70px}
+  .s6 .now b i{font-style:normal;font-size:.28em;margin:0 4px 0 2px}
+  .s6 .now em{font-style:normal;font-size:32px;font-weight:900;margin-left:4px}
+  .s6 .tax{font-size:28px;margin-left:4px}
   .s6 .safe{position:absolute;left:90px;right:90px;bottom:44px;height:120px;border-radius:24px;background:#231f20;color:#fff;display:flex;align-items:center;justify-content:center;gap:20px;font-size:42px;font-weight:900}
   .s6 .safe b{color:var(--lime)}
 
@@ -114,15 +117,39 @@
   .s7 .body{background:var(--bg)}
   .s7 .photo{left:0;right:0;top:0;height:420px}
   .s7 .head{position:absolute;left:0;right:0;top:450px;text-align:center}
-  .s7 .cta{position:absolute;left:90px;right:90px;top:610px;background:#fff;border-radius:28px;box-shadow:0 8px 30px rgba(58,70,74,.12);padding:34px 40px;text-align:center}
-  .s7 .stp{display:flex;align-items:center;justify-content:center;gap:18px;font-size:40px;font-weight:900}
-  .s7 .stp i{font-style:normal;background:var(--ink);color:#fff;border-radius:12px;padding:4px 18px;font-size:34px}
-  .s7 .stp .ar{width:0;height:0;border-left:16px solid var(--ink);border-top:12px solid transparent;border-bottom:12px solid transparent}
-  .s7 .line{display:inline-block;margin-top:22px;background:#06c755;color:#fff;font-size:44px;font-weight:900;border-radius:60px;padding:14px 56px}
-  .s7 .gift{margin-top:24px;font-size:38px;font-weight:900;color:var(--mag)}
-  .s7 .gift b{background:linear-gradient(transparent 60%,#ffd6ec 60%)}
-  .s7 .acc{position:absolute;left:90px;right:90px;bottom:40px;display:flex;gap:20px}
-  .s7 .acc div{flex:1;height:96px;border-radius:48px;background:#fff;border:3px solid var(--mag);color:var(--mag);display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:900}
+  .s7 .photo{height:350px}
+  .s7 .head{top:370px}
+  .s7 .ways{position:absolute;left:80px;right:80px;top:530px;display:flex;flex-direction:column;gap:18px}
+  .s7 .way{display:flex;align-items:center;gap:22px;background:#fff;border-radius:24px;box-shadow:0 6px 20px rgba(58,70,74,.1);height:120px;padding:0 30px}
+  .s7 .no{width:64px;height:64px;border-radius:50%;background:#222;color:var(--lime);font-family:"Montserrat",sans-serif;font-weight:800;font-size:34px;display:flex;align-items:center;justify-content:center;flex:none}
+  .s7 .line{flex:1;text-align:center;background:#06c755;color:#fff;font-size:44px;font-weight:900;border-radius:60px;padding:14px 0}
+  .s7 .tel{flex:1;text-align:center;line-height:1.2}
+  .s7 .tel small{display:block;font-size:30px;font-weight:700;color:#555}
+  .s7 .tel b{font-family:"Montserrat",sans-serif;font-weight:800;font-size:54px;letter-spacing:.02em}
+  .s7 .gift{position:absolute;left:80px;right:80px;bottom:32px;background:var(--mag);color:#fff;border-radius:24px;text-align:center;padding:20px 20px 24px}
+  .s7 .gift .g1{font-size:34px;font-weight:700}
+  .s7 .gift .g2{font-size:60px;font-weight:900;color:var(--lime);line-height:1.15}
+  .s7 .gift .g3{font-size:28px;font-weight:700;margin-top:6px}
+
+  /* 2〜5枚目：濃い背景で目立たせる */
+  .dk .body{background:#1e2427;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 22px);color:#fff}
+  .dk .h{color:#fff}
+  .dk .h .hl{color:#1e2427}
+  .dk .en{color:var(--lime);text-shadow:none}
+  .dk .pno{background:var(--lime);color:#1e2427}
+  .s2.dk .photo::after{background:linear-gradient(180deg,rgba(30,36,39,0) 35%,rgba(30,36,39,1) 100%)}
+  .s2.dk .item{color:#222;box-shadow:none;border-left:10px solid var(--lime)}
+  .s2.dk .foot b,.s4.dk .item b,.s5.dk .note b{color:var(--lime)}
+  .s3.dk .flow::before{background:repeating-linear-gradient(180deg,#5d6a6e 0 10px,transparent 10px 18px)}
+  .s3.dk .num{background:#1e2427;border-color:#fff;color:#fff}
+  .s3.dk .txt small{color:#aab6b9}
+  .s3.dk .fl{background:transparent;color:var(--lime);border-color:var(--lime)}
+  .s3.dk .time{background:var(--lime);color:#1e2427}
+  .s3.dk .main{color:#222;background:#fff}
+  .s3.dk .main .num{color:#fff}
+  .s4.dk .item{border-bottom-color:#46525a}
+  .s4.dk .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,36,39,0) 70%,rgba(30,36,39,1) 100%)}
+  .s5.dk .card{border:3px solid var(--lime)}
 </style>
 </head>
 <body>
@@ -143,7 +170,7 @@
 </section>
 
 <!-- ============ 2 おすすめ ============ -->
-<section class="slide s2" id="s2">
+<section class="slide s2 dk" id="s2">
   <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">02 / 07</div>
   <div class="body">
@@ -161,7 +188,7 @@
 </section>
 
 <!-- ============ 3 流れ ============ -->
-<section class="slide s3" id="s3">
+<section class="slide s3 dk" id="s3">
   <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">03 / 07</div>
   <div class="body">
@@ -179,7 +206,7 @@
 </section>
 
 <!-- ============ 4 やること ============ -->
-<section class="slide s4" id="s4">
+<section class="slide s4 dk" id="s4">
   <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">04 / 07</div>
   <div class="body">
@@ -197,7 +224,7 @@
 </section>
 
 <!-- ============ 5 手ぶら ============ -->
-<section class="slide s5" id="s5">
+<section class="slide s5 dk" id="s5">
   <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">05 / 07</div>
   <div class="body">
@@ -220,10 +247,10 @@
     <div class="photo"><img src="room.jpg" style="width:1080px;top:-120px;left:0" alt=""></div>
     <div class="head"><div class="en">PRICE</div><div class="h">体験<span class="hl">料金</span></div></div>
     <div class="price">
-      <div class="reg">通常<s>10,000円</s></div>
+      <div class="reg">通常<s>10,000円</s><span class="tax">（税込）</span></div>
       <div class="arrow"></div>
       <div class="camp">キャンペーン中</div>
-      <div class="now"><b>1,000</b><span>円</span></div>
+      <div class="now"><b>1<i>,</i>000</b><span>円</span><em>（税込）</em></div>
     </div>
     <div class="safe"><b>無理な勧誘</b>はいたしません</div>
   </div>
@@ -237,12 +264,11 @@
   <div class="body">
     <div class="photo"><img src="stretch.jpg" style="width:1080px;top:-20px;left:0" alt=""></div>
     <div class="head"><div class="en">RESERVE</div><div class="h">ご予約<span class="hl">方法</span></div></div>
-    <div class="cta">
-      <div class="stp"><i>プロフィール</i><span class="ar"></span>リンクをタップ</div>
-      <div class="line">公式LINEから簡単予約</div>
-      <div class="gift"><b>インスタからのご予約限定　入会特典あり</b></div>
+    <div class="ways">
+      <div class="way"><span class="no">1</span><div class="line">公式LINEから簡単予約</div></div>
+      <div class="way"><span class="no">2</span><div class="tel"><small>お電話でもご予約いただけます</small><b>TEL 011-621-8883</b></div></div>
     </div>
-    <div class="acc"><div style="font-family:Montserrat,sans-serif;letter-spacing:.04em">@gymlegame_kotoni</div></div>
+    <div class="gift"><div class="g1">インスタからのご予約限定</div><div class="g2">入会特典あり！</div><div class="g3">プロフィールのリンクからご予約お待ちしております</div></div>
   </div>
   <div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div>
 </section>
