@@ -99,7 +99,7 @@
   .s6 .photo{left:0;right:0;top:0;height:400px}
   .s6 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,249,243,.1) 30%,rgba(247,249,243,1) 100%)}
   .s6 .head{position:absolute;left:0;right:0;top:300px;text-align:center}
-  .s6 .price{position:absolute;left:90px;right:90px;top:450px;background:#fff;border-radius:28px;box-shadow:0 8px 30px rgba(58,70,74,.12);padding:30px 40px 34px;text-align:center}
+  .s6 .price{position:absolute;left:90px;right:90px;top:560px;background:#fff;border-radius:28px;box-shadow:0 8px 30px rgba(58,70,74,.12);padding:30px 40px 34px;text-align:center}
   .s6 .reg{font-size:38px;font-weight:700;color:#7a8487}
   .s6 .reg s{font-family:"Montserrat",sans-serif;font-weight:600;font-size:52px;text-decoration-thickness:4px;text-decoration-color:var(--mag);margin-left:8px}
   .s6 .arrow{width:0;height:0;border-left:30px solid transparent;border-right:30px solid transparent;border-top:30px solid var(--mag);margin:18px auto 10px}
@@ -117,23 +117,25 @@
   .s7 .body{background:var(--bg)}
   .s7 .photo{left:0;right:0;top:0;height:420px}
   .s7 .head{position:absolute;left:0;right:0;top:450px;text-align:center}
-  .s7 .photo{height:300px}
-  .s7 .head{top:318px}
-  .s7 .gift{position:absolute;left:70px;right:70px;top:476px;background:var(--mag);color:#fff;border-radius:24px;text-align:center;padding:22px 20px 22px}
-  .s7 .gift .g1{display:flex;align-items:center;justify-content:center;gap:26px;font-size:40px;font-weight:900}
+  .s7 .photo{height:360px}
+  .s7 .head{top:378px}
+  .s7 .gift{position:absolute;left:70px;right:70px;top:540px;background:var(--mag);color:#fff;border-radius:24px;display:flex;align-items:center;gap:18px;height:150px;padding:0 24px 0 28px}
+  .s7 .gift .gt{flex:1;text-align:center}
+  .s7 .gift .no{background:#fff;color:var(--mag)}
+  .s7 .gift .g1{display:flex;align-items:center;justify-content:center;gap:24px;font-size:38px;font-weight:900}
   .s7 .gift .bub{position:relative;background:var(--lime);color:#222;font-size:38px;font-weight:900;border-radius:40px;padding:6px 26px 8px;transform:rotate(-3deg)}
   .s7 .gift .bub::before{content:"";position:absolute;left:-18px;top:50%;margin-top:-10px;border-right:22px solid var(--lime);border-top:10px solid transparent;border-bottom:10px solid transparent}
-  .s7 .gift .g2{font-size:30px;font-weight:700;margin-top:10px}
-  .s7 .ways{position:absolute;left:70px;right:70px;top:666px;display:flex;flex-direction:column;gap:16px}
-  .s7 .way{display:flex;align-items:center;gap:22px;background:#fff;border-radius:24px;box-shadow:0 6px 20px rgba(58,70,74,.1);height:106px;padding:0 28px}
-  .s7 .way.hp{height:150px}
+  .s7 .gift .g2{font-size:28px;font-weight:700;margin-top:10px}
+  .s7 .ways{position:absolute;left:70px;right:70px;top:712px;display:flex;flex-direction:column;gap:16px}
+  .s7 .way{display:flex;align-items:center;gap:22px;background:#fff;border-radius:24px;box-shadow:0 6px 20px rgba(58,70,74,.1);height:120px;padding:0 28px}
+  .s7 .way.hp{height:160px}
   .s7 .no{width:60px;height:60px;border-radius:50%;background:#222;color:var(--lime);font-family:"Montserrat",sans-serif;font-weight:800;font-size:32px;display:flex;align-items:center;justify-content:center;flex:none}
   .s7 .line{flex:1;text-align:center;background:#06c755;color:#fff;font-size:42px;font-weight:900;border-radius:60px;padding:12px 0}
   .s7 .hpb{flex:1;text-align:center}
   .s7 .hpb small{display:block;font-size:32px;font-weight:900;margin-bottom:10px}
-  .s7 .search{display:flex;align-items:center;justify-content:space-between;border:3px solid #34406b;border-radius:50px;height:68px;padding:0 8px 0 30px}
+  .s7 .search{position:relative;width:640px;margin:0 auto;display:flex;align-items:center;justify-content:center;border:3px solid #34406b;border-radius:50px;height:70px;padding:0 66px}
   .s7 .search span{font-size:34px;font-weight:700;color:#333;letter-spacing:.04em}
-  .s7 .search i{width:52px;height:52px;border-radius:50%;background:#34406b;display:flex;align-items:center;justify-content:center}
+  .s7 .search i{position:absolute;right:7px;top:6px;width:52px;height:52px;border-radius:50%;background:#34406b;display:flex;align-items:center;justify-content:center}
   .s7 .tel{flex:1;text-align:center;line-height:1.2}
   .s7 .tel small{display:block;font-size:28px;font-weight:700;color:#555}
   .s7 .tel b{font-family:"Montserrat",sans-serif;font-weight:800;font-size:50px;letter-spacing:.02em}
@@ -239,7 +241,6 @@
       <div class="camp">キャンペーン中</div>
       <div class="now"><b>1<i>,</i>000</b><span>円</span><em>（税込）</em></div>
     </div>
-    <div class="safe"><b>無理な勧誘</b>はいたしません</div>
   </div>
   <div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div>
 </section>
@@ -251,12 +252,11 @@
   <div class="body">
     <div class="photo"><img src="stretch.jpg" style="width:1080px;top:-20px;left:0" alt=""></div>
     <div class="head"><div class="en">RESERVE</div><div class="h">ご予約<span class="hl">方法</span></div></div>
-    <div class="gift">
+    <div class="gift"><span class="no">1</span><div class="gt">
       <div class="g1">インスタからのご予約限定<span class="bub">入会特典あり！</span></div>
       <div class="g2">プロフィールのリンクからご予約お待ちしております</div>
-    </div>
+    </div></div>
     <div class="ways">
-      <div class="way"><span class="no">1</span><div class="line">公式LINEから簡単予約</div></div>
       <div class="way hp"><span class="no">2</span><div class="hpb"><small>公式ホームページからもご予約OK</small><div class="search"><span>琴似 パーソナルジム レガーメ</span><i><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></i></div></div></div>
       <div class="way"><span class="no">3</span><div class="tel"><small>お電話でもご予約いただけます</small><b>TEL 011-621-8883</b></div></div>
     </div>
