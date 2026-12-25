@@ -93,7 +93,7 @@
   .s6 .photo{left:0;right:0;top:0;height:400px}
   .s6 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,249,243,.1) 30%,rgba(247,249,243,1) 100%)}
   .s6 .head{position:absolute;left:0;right:0;top:300px;text-align:center}
-  .s6 .price{position:absolute;left:90px;right:90px;top:560px;background:#fff;border-radius:28px;box-shadow:0 8px 30px rgba(58,70,74,.12);padding:30px 40px 34px;text-align:center}
+  .s6 .price{position:absolute;left:90px;right:90px;top:510px;background:#fff;border-radius:28px;box-shadow:0 8px 30px rgba(58,70,74,.12);padding:30px 40px 34px;text-align:center}
   .s6 .reg{font-size:38px;font-weight:700;color:#7a8487}
   .s6 .reg s{font-family:"Montserrat",sans-serif;font-weight:600;font-size:52px;text-decoration-thickness:4px;text-decoration-color:var(--mag);margin-left:8px}
   .s6 .arrow{width:0;height:0;border-left:30px solid transparent;border-right:30px solid transparent;border-top:30px solid var(--mag);margin:18px auto 10px}
@@ -158,6 +158,11 @@
   .s7.alt .lk{flex:1;text-align:center;font-size:50px;font-weight:900}
   .s7.alt .tel small{font-size:34px;margin-bottom:6px}
   .s7.alt .tel b{font-size:62px}
+
+  /* 3枚目：右側に写真を透かしで入れる */
+  .s3 .photo{inset:0}.s3 .photo::after{content:"";position:absolute;inset:0}
+.s3 .photo::after{background:radial-gradient(ellipse 330px 210px at 560px 925px,rgba(247,249,243,1) 0,rgba(247,249,243,1) 55%,rgba(247,249,243,0) 100%),linear-gradient(90deg,rgba(247,249,243,1) 0,rgba(247,249,243,.97) 42%,rgba(247,249,243,.72) 62%,rgba(247,249,243,.12) 82%,rgba(247,249,243,.05) 100%)}
+.s3 .flow{left:70px}.s3 .head{text-align:left;left:70px}
 </style>
 </head>
 <body>
@@ -199,7 +204,7 @@
 <section class="slide s3" id="s3">
   <div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
   <div class="pno">03 / 07</div>
-  <div class="body">
+  <div class="body"><div class="photo"><img src="cable.jpg" style="height:1086px;left:-70px;top:0" alt=""></div>
     <div class="head"><div class="en">FLOW</div><div class="h">当日の<span class="hl">流れ</span></div><div class="time">全体で約<b>80</b>分</div></div>
     <div class="flow">
       <div class="step"><div class="num">1</div><div class="txt"><div>受付<small>受付書のご記入</small></div></div></div>
