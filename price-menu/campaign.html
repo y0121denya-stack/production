@@ -118,13 +118,13 @@
   .prow.hd + .prow{border-top:1.5px dashed var(--line) !important;margin-top:0 !important}
   /* 縁：影なし・太めの枠線 */
   .cmp-wrap,.perk{box-shadow:none !important;border:2.5px solid var(--line)}
-  /* 通常価格は白、15%OFF列は20%OFF列より控えめなピンク */
+  /* 通常価格は白、カード・QR列は現金・振込列より控えめなピンク */
   .cmp th.reg,.cmp td.reg{background:#fff}
   .cmp td.cash{background:#f8d5e1}
   .cmp td.card{background:#fcebf1}
   /* 看板の影もなし */
   .hero{box-shadow:none}
-  /* 20%OFF列の金額は濃い文字色で読みやすく */
+  /* 現金・振込列の金額は濃い文字色で読みやすく */
   .cmp td.cash .yen{color:var(--ink)}
   /* 90分・60分を別々の表に分け、左上にコース名 */
   .cmp-wrap + .cmp-wrap{margin-top:5mm}
@@ -154,7 +154,7 @@
   section{margin-top:7mm}
   .notice{margin-top:4mm !important}
   .cmp-wrap + .cmp-wrap{margin-top:4mm}
-  /* セル内の線はすべて白。20%OFF列の縁取りは外して二重線を解消 */
+  /* セル内の線はすべて白。現金・振込列の縁取りは外して二重線を解消 */
   .cmp td.cash,.cmp th.cash,.cmp tr:last-child td.cash{box-shadow:none !important}
   .cmp th,.cmp td{border-top:1.5px solid #fff !important;border-left:1.5px solid #fff !important;border-right:none !important;border-bottom:none !important}
   .cmp tr:first-child th{border-top:none !important}
@@ -222,10 +222,10 @@
         <colgroup><col class="c-term"><col class="c-reg"><col class="c-cash"><col class="c-card"></colgroup>
         <tr class="ttl"><th colspan="4" class="ttl"><span class="k">短期集中</span><span class="num">90</span>分コース</th></tr>
         <tr><th class="termh">期間</th><th class="reg">通常価格</th>
-          <th class="cash"><span class="how">現金払い・振込<small>&nbsp;</small></span><span class="off"><b>20</b>%OFF</span></th>
-          <th class="card"><span class="how">クレジットカード・QR決済<small>（あとで分割OK）</small></span><span class="off"><b>15</b>%OFF</span></th></tr>
-          <tr><td class="term"><span class="n">2</span>ヶ月</td><td class="reg"><span class="yen">288,000<small>円</small></span></td><td class="cash"><span class="yen">230,400<small>円</small></span></td><td class="card"><span class="yen">244,800<small>円</small></span></td></tr>
-          <tr><td class="term"><span class="n">3</span>ヶ月</td><td class="reg"><span class="yen">388,000<small>円</small></span></td><td class="cash"><span class="yen">310,400<small>円</small></span></td><td class="card"><span class="yen">329,800<small>円</small></span></td></tr>
+          <th class="cash"><span class="how">現金払い・振込<small>&nbsp;</small></span><span class="off"><b>15</b>%OFF</span></th>
+          <th class="card"><span class="how">クレジットカード・QR決済<small>（あとで分割OK）</small></span><span class="off"><b>10</b>%OFF</span></th></tr>
+          <tr><td class="term"><span class="n">2</span>ヶ月</td><td class="reg"><span class="yen">288,000<small>円</small></span></td><td class="cash"><span class="yen">244,800<small>円</small></span></td><td class="card"><span class="yen">259,200<small>円</small></span></td></tr>
+          <tr><td class="term"><span class="n">3</span>ヶ月</td><td class="reg"><span class="yen">388,000<small>円</small></span></td><td class="cash"><span class="yen">329,800<small>円</small></span></td><td class="card"><span class="yen">349,200<small>円</small></span></td></tr>
       </table>
     </div>
     <div class="cmp-wrap t60">
@@ -233,10 +233,10 @@
         <colgroup><col class="c-term"><col class="c-reg"><col class="c-cash"><col class="c-card"></colgroup>
         <tr class="ttl"><th colspan="4" class="ttl"><span class="k">短期集中</span><span class="num">60</span>分コース</th></tr>
         <tr><th class="termh">期間</th><th class="reg">通常価格</th>
-          <th class="cash"><span class="how">現金払い・振込<small>&nbsp;</small></span><span class="off"><b>20</b>%OFF</span></th>
-          <th class="card"><span class="how">クレジットカード・QR決済<small>（あとで分割OK）</small></span><span class="off"><b>15</b>%OFF</span></th></tr>
-          <tr><td class="term"><span class="n">2</span>ヶ月<span class="pil">（ピラティスは3ヶ月）</span></td><td class="reg"><span class="yen">198,000<small>円</small></span></td><td class="cash"><span class="yen">158,400<small>円</small></span></td><td class="card"><span class="yen">168,300<small>円</small></span></td></tr>
-          <tr><td class="term"><span class="n">3</span>ヶ月<span class="pil">（ピラティスは4ヶ月）</span></td><td class="reg"><span class="yen">270,000<small>円</small></span></td><td class="cash"><span class="yen">216,000<small>円</small></span></td><td class="card"><span class="yen">229,500<small>円</small></span></td></tr>
+          <th class="cash"><span class="how">現金払い・振込<small>&nbsp;</small></span><span class="off"><b>15</b>%OFF</span></th>
+          <th class="card"><span class="how">クレジットカード・QR決済<small>（あとで分割OK）</small></span><span class="off"><b>10</b>%OFF</span></th></tr>
+          <tr><td class="term"><span class="n">2</span>ヶ月<span class="pil">（ピラティスは3ヶ月）</span></td><td class="reg"><span class="yen">198,000<small>円</small></span></td><td class="cash"><span class="yen">168,300<small>円</small></span></td><td class="card"><span class="yen">178,200<small>円</small></span></td></tr>
+          <tr><td class="term"><span class="n">3</span>ヶ月<span class="pil">（ピラティスは4ヶ月）</span></td><td class="reg"><span class="yen">270,000<small>円</small></span></td><td class="cash"><span class="yen">229,500<small>円</small></span></td><td class="card"><span class="yen">243,000<small>円</small></span></td></tr>
       </table>
     </div>
   </section>
