@@ -1,0 +1,73 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Old+Mincho:wght@600;700&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --grad: linear-gradient(90deg,#eefaa0 0%,#c9f3c4 45%,#9fe6ea 100%);
+    --ink:#222222; --lime:#d6ff3a; --limeD:#9ccc00; --mag:#b5006e; --cyan:#0fb2c4; --bg:#f7f9f3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#888;font-family:"Zen Maru Gothic",sans-serif;color:var(--ink)}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#fff;margin-bottom:20px}
+  .band{position:absolute;left:0;right:0;height:132px;background:var(--grad);display:flex;align-items:center;z-index:5}
+  .top{top:0;justify-content:space-between;padding:0 78px}
+  .top img{height:68px}
+  .top .sep{width:2px;height:64px;background:rgba(58,70,74,.35)}
+  .top .st{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:40px;letter-spacing:.06em;color:#34406b}
+  .top .st b{font-size:46px}
+  .bottom{bottom:0;justify-content:center;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:36px;letter-spacing:.1em;color:#4a4a4a}
+  .bottom .box{border:2px solid rgba(58,70,74,.55);height:92px;width:994px;display:flex;align-items:center;justify-content:center;gap:16px}
+  .body{position:absolute;left:0;right:0;top:132px;height:1086px}
+  .pno{position:absolute;right:40px;top:156px;z-index:6;background:rgba(35,31,32,.75);color:#fff;font-family:"Montserrat",sans-serif;font-weight:600;font-size:24px;padding:6px 16px;border-radius:30px;letter-spacing:.05em}
+  .en{font-family:"Montserrat",sans-serif;font-weight:800;letter-spacing:.4em;font-size:28px;color:#34406b;text-shadow:0 0 8px #fff,0 0 4px #fff}
+  .h{font-weight:900;font-size:70px;letter-spacing:.06em;line-height:1.25}
+  .h .hl{color:var(--mag);position:relative}
+  .check{width:46px;height:46px;flex:none}
+  .photo{position:absolute;overflow:hidden}
+  .photo img{position:absolute}
+
+
+  .body{background:var(--bg)}
+  /* 1 表紙 */
+  .s1 .photo{inset:0}
+  .s1 .pan{position:absolute;left:0;right:0;top:270px;height:610px;background:rgba(255,255,255,.86);clip-path:polygon(0 0,100% 90px,100% 100%,0 calc(100% - 90px))}
+  .s1 .copy{position:absolute;left:0;right:0;top:372px;text-align:center}
+  .s1 .lead{font-size:40px;font-weight:900;letter-spacing:.06em}
+  .s1 .t1{font-size:76px;font-weight:900;letter-spacing:.06em;line-height:1.3;margin-top:8px}
+  .s1 .t2{font-size:120px;font-weight:900;letter-spacing:.03em;line-height:1.25}
+  .s1 .t2 .hl{color:var(--mag)}
+  .s1 .tags{display:flex;justify-content:center;gap:18px;margin-top:22px}
+  .s1 .tags span{border:4px solid var(--mag);color:var(--mag);background:#fff;border-radius:50px;font-size:30px;font-weight:900;padding:6px 26px 8px}
+  .s1 .swipe{position:absolute;right:50px;bottom:36px;font-family:Montserrat,sans-serif;font-weight:800;font-size:38px;color:var(--mag);background:#fff;border-radius:40px;padding:6px 26px}
+  /* 2 最後の1枚 */
+  .s2 .photo{left:0;right:0;top:0;height:420px}
+  .s2 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,249,243,.1) 25%,rgba(247,249,243,.88) 62%,rgba(247,249,243,1) 100%)}
+  .s2 .head{position:absolute;left:0;right:0;top:196px;text-align:center}
+  .s2 .h{font-size:66px}
+  .s2 .row{position:absolute;left:50px;right:50px;top:368px;display:flex;gap:20px}
+  .s2 .c{flex:1;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 6px 20px rgba(58,70,74,.12);text-align:center}
+  .s2 .c div{height:200px;position:relative;overflow:hidden} .s2 .c img{position:absolute}
+  .s2 .c p{height:122px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900;line-height:1.35}
+  .s2 .c p u{text-decoration:none;color:var(--mag)}
+  .s2 .rv{position:absolute;left:0;right:0;top:712px;text-align:center;font-size:42px;font-weight:900;letter-spacing:.04em}
+  .s2 .rv::before,.s2 .rv::after{content:"";display:inline-block;width:150px;height:4px;border-radius:4px;background:var(--mag);vertical-align:middle;margin:0 26px;position:relative;top:-3px}
+  .way{position:absolute;left:70px;right:70px;border-radius:24px;display:flex;align-items:center;padding:0 32px;height:126px}
+  .no{width:64px;height:64px;border-radius:50%;font-family:Montserrat,sans-serif;font-weight:800;font-size:34px;display:flex;align-items:center;justify-content:center;flex:none}
+  .w1{top:786px;background:var(--mag);color:#fff} .w1 .no{background:#fff;color:var(--mag)}
+  .w1 b{flex:1;text-align:center;font-size:46px;font-weight:900}
+  .w2{top:930px;background:#fff;box-shadow:0 6px 20px rgba(58,70,74,.1)} .w2 .no{background:#222;color:var(--lime)}
+  .w2 div{flex:1;text-align:center;line-height:1.25} .w2 small{display:block;font-size:27px;font-weight:700;color:#555}
+  .w2 b{font-family:Montserrat,sans-serif;font-weight:800;font-size:50px}
+</style></head><body>
+<section class="slide s1" id="s1"><div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div><div class="body"><div class="photo"><img src="floor.jpg" style="height:1086px;left:-190px" alt=""></div><div class="pan"></div>
+<div class="copy"><div class="lead">ジムの中をのぞいてみませんか？</div><div class="t1">レガーメの</div><div class="t2"><span class="hl">施設</span>のご紹介</div>
+<div class="tags"><span>男女別更衣室</span><span>シャワーあり</span><span>専用駐車場</span></div></div><div class="swipe">Swipe &gt;&gt;</div></div><div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div></section>
+<section class="slide s2" id="s2"><div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div><div class="body"><div class="photo"><img src="floor.jpg" style="width:1080px;top:-160px" alt=""></div>
+<div class="head"><div class="en">VISIT US</div><div class="h">まずは<span class="hl">お気軽に</span>お越しください</div></div>
+<div class="row">
+<div class="c"><div><img src="room.jpg" style="width:330px;top:-30px;left:-5px" alt=""></div><p>施設見学</p></div>
+<div class="c"><div><img src="counsel.jpg" style="width:330px;top:-8px;left:-5px" alt=""></div><p><span>トレーナーとの<br><u>無料</u>カウンセリング</span></p></div>
+<div class="c"><div><img src="p4_train.jpg" style="width:330px;top:0;left:-5px" alt=""></div><p><span>パーソナル<br>体験も<u>可能</u></span></p></div></div>
+<div class="rv">ご予約はこちら</div>
+<div class="way w1"><span class="no">1</span><b>プロフィールのリンクから予約</b></div>
+<div class="way w2"><span class="no">2</span><div><small>お電話でもご予約いただけます</small><b>TEL 011-621-8883</b></div></div>
+</div><div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div></section></body></html>
