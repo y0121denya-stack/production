@@ -1,0 +1,53 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Old+Mincho:wght@600;700&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --grad: linear-gradient(90deg,#eefaa0 0%,#c9f3c4 45%,#9fe6ea 100%);
+    --ink:#222222; --lime:#d6ff3a; --limeD:#9ccc00; --mag:#b5006e; --cyan:#0fb2c4; --bg:#f7f9f3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#888;font-family:"Zen Maru Gothic",sans-serif;color:var(--ink)}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#fff;margin-bottom:20px}
+  .band{position:absolute;left:0;right:0;height:132px;background:var(--grad);display:flex;align-items:center;z-index:5}
+  .top{top:0;justify-content:space-between;padding:0 78px}
+  .top img{height:68px}
+  .top .sep{width:2px;height:64px;background:rgba(58,70,74,.35)}
+  .top .st{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:40px;letter-spacing:.06em;color:#34406b}
+  .top .st b{font-size:46px}
+  .bottom{bottom:0;justify-content:center;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:36px;letter-spacing:.1em;color:#4a4a4a}
+  .bottom .box{border:2px solid rgba(58,70,74,.55);height:92px;width:994px;display:flex;align-items:center;justify-content:center;gap:16px}
+  .body{position:absolute;left:0;right:0;top:132px;height:1086px}
+  .pno{position:absolute;right:40px;top:156px;z-index:6;background:rgba(35,31,32,.75);color:#fff;font-family:"Montserrat",sans-serif;font-weight:600;font-size:24px;padding:6px 16px;border-radius:30px;letter-spacing:.05em}
+  .en{font-family:"Montserrat",sans-serif;font-weight:800;letter-spacing:.4em;font-size:28px;color:#34406b;text-shadow:0 0 8px #fff,0 0 4px #fff}
+  .h{font-weight:900;font-size:70px;letter-spacing:.06em;line-height:1.25}
+  .h .hl{color:var(--mag);position:relative}
+  .check{width:46px;height:46px;flex:none}
+  .photo{position:absolute;overflow:hidden}
+  .photo img{position:absolute}
+
+
+  /* アクセス表紙：最近の投稿に合わせた版 */
+  .body{background:var(--bg)}
+  .photo{left:0;right:0;top:0;height:900px}
+  .pan{position:absolute;left:0;right:0;top:622px;bottom:0;background:linear-gradient(180deg,rgba(255,255,255,.88) 0,rgba(255,255,255,.93) 30%,#fbfcf8 54%);clip-path:polygon(0 0,100% 80px,100% 100%,0 100%)}
+  .copy{position:absolute;left:0;right:0;top:674px;text-align:center}
+  .lead{font-size:42px;font-weight:900;letter-spacing:.08em}
+  .walk{display:flex;justify-content:center;align-items:baseline;gap:12px;font-weight:900;font-size:96px;line-height:1;margin-top:2px}
+  .walk b{font-family:Montserrat,sans-serif;font-weight:800;font-size:180px;line-height:.98;color:var(--mag)}
+  .ttl{font-size:62px;font-weight:900;letter-spacing:.04em;line-height:1.3;margin-top:12px}
+  .ttl .hl{color:var(--mag)}
+  .swipe{position:absolute;right:50px;bottom:22px;font-family:Montserrat,sans-serif;font-weight:800;font-size:36px;color:var(--mag)}
+
+  /* イラスト版 */
+  .ill{position:absolute;inset:0;background:linear-gradient(135deg,#f6fbd9 0%,#e3f6e0 50%,#d3f1f3 100%)}
+  .ill img{position:absolute;width:716px;left:182px;top:8px;mix-blend-mode:multiply}
+  .ill .wall{position:absolute;left:182px;top:8px;width:716px;height:716px;background:#fff;clip-path:polygon(9.9% 2%,89.6% 3%,90.3% 100%,8% 100%)}
+  .ill img.bgd{left:0;top:0;width:1080px;mix-blend-mode:normal;opacity:.6}
+  .pan{top:652px;background:rgba(255,255,255,.8);clip-path:polygon(0 0,100% 60px,100% 100%,0 100%)}
+  .copy{top:712px} .lead{font-size:40px} .walk{font-size:88px} .walk b{font-size:160px} .ttl{font-size:60px;margin-top:6px}
+</style></head><body>
+<section class="slide" id="s1"><div class="band top"><img src="logo_dark.png" alt=""><div class="sep"></div><div class="st">パーソナル×ジム通い放題</div></div>
+<div class="body"><div class="ill"><img class="bgd" src="bg_draw.png" alt=""><div class="wall"></div><img src="shop_illust.png" alt=""></div><div class="pan"></div>
+<div class="copy"><div class="lead">地下鉄琴似駅から</div><div class="walk"><span>徒歩</span><b>1</b><span>分</span></div><div class="ttl">レガーメまでの<span class="hl">道のり</span></div></div>
+<div class="swipe">Swipe &gt;&gt;</div></div>
+<div class="band bottom"><div class="box">地下鉄琴似駅徒歩1分／専用駐車場あり</div></div></section></body></html>
